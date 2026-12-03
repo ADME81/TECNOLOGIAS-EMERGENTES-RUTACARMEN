@@ -1,0 +1,10 @@
+node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+.coverage
+*.db
+.env
+datos/osm_teselas/
+.venv/
+*.log

@@ -1,0 +1,322 @@
+[
+ {
+  "consulta": "Parque Central",
+  "nombre": "Parque Central",
+  "tipo": "leisure/park",
+  "lat": 18.6454478,
+  "lon": -91.7812978,
+  "osm": "way/114007184"
+ },
+ {
+  "consulta": "Universidad Autónoma del Carmen",
+  "nombre": "Universidad Autónoma del Carmen",
+  "tipo": "amenity/university",
+  "lat": 18.6470209,
+  "lon": -91.8186366,
+  "osm": "way/1474191510"
+ },
+ {
+  "consulta": "Aeropuerto Internacional de Ciudad del Carmen",
+  "nombre": "Aeropuerto Internacional de Ciudad del Carmen",
+  "tipo": "aeroway/aerodrome",
+  "lat": 18.6517384,
+  "lon": -91.8004627,
+  "osm": "way/113835871"
+ },
+ {
+  "consulta": "Playa Norte",
+  "nombre": "COL. PLAYA NORTE",
+  "tipo": "place/hamlet",
+  "lat": 18.6616572,
+  "lon": -91.8393398,
+  "osm": "node/2332380663"
+ },
+ {
+  "consulta": "Morelos",
+  "nombre": "Parque Morelos",
+  "tipo": "leisure/park",
+  "lat": 18.6588329,
+  "lon": -91.826601,
+  "osm": "way/1474008753"
+ },
+ {
+  "consulta": "Petrolera",
+  "nombre": "COL. PETROLERA",
+  "tipo": "place/hamlet",
+  "lat": 18.6489305,
+  "lon": -91.8157579,
+  "osm": "node/2332383339"
+ },
+ {
+  "consulta": "Tila",
+  "nombre": "Parque Tila",
+  "tipo": "leisure/park",
+  "lat": 18.6443529,
+  "lon": -91.8303794,
+  "osm": "way/754727144"
+ },
+ {
+  "consulta": "Insurgentes",
+  "nombre": "COL. INSURGENTES",
+  "tipo": "place/hamlet",
+  "lat": 18.657388,
+  "lon": -91.8145358,
+  "osm": "node/2332382597"
+ },
+ {
+  "consulta": "Renovación",
+  "nombre": "FRACC. SANTA ISABEL (Renovacion VI)",
+  "tipo": "place/hamlet",
+  "lat": 18.6506135,
+  "lon": -91.784336,
+  "osm": "node/2333185131"
+ },
+ {
+  "consulta": "Manigua",
+  "nombre": "Col. MANIGUA",
+  "tipo": "place/hamlet",
+  "lat": 18.6352028,
+  "lon": -91.8181086,
+  "osm": "node/2333153269"
+ },
+ {
+  "consulta": "Caleta",
+  "nombre": "Arroyo la Caleta",
+  "tipo": "waterway/river",
+  "lat": 18.6592681,
+  "lon": -91.8152066,
+  "osm": "way/993785313"
+ },
+ {
+  "consulta": "Guanal",
+  "nombre": "COL. GUANAL",
+  "tipo": "place/hamlet",
+  "lat": 18.6340678,
+  "lon": -91.8321515,
+  "osm": "node/2332376170"
+ },
+ {
+  "consulta": "Benito Juárez",
+  "nombre": "COL. BENITO JUAREZ",
+  "tipo": "place/hamlet",
+  "lat": 18.6447182,
+  "lon": -91.8141174,
+  "osm": "node/2333155258"
+ },
+ {
+  "consulta": "Aviación",
+  "nombre": "Avenida Aviación",
+  "tipo": "highway/secondary",
+  "lat": 18.6476889,
+  "lon": -91.8119963,
+  "osm": "way/694618900"
+ },
+ {
+  "consulta": "Playón",
+  "nombre": "Parque Primero de Mayo",
+  "tipo": "leisure/park",
+  "lat": 18.6552304,
+  "lon": -91.8227278,
+  "osm": "way/1474008755"
+ },
+ {
+  "consulta": "Justo Sierra",
+  "nombre": "Avenida Justo Sierra",
+  "tipo": "highway/residential",
+  "lat": 18.6498256,
+  "lon": -91.8180936,
+  "osm": "way/113843577"
+ },
+ {
+  "consulta": "Hospital General",
+  "nombre": "Hospital General Dra. María del Socorro Quiroga Aguilar",
+  "tipo": "building/hospital",
+  "lat": 18.6463289,
+  "lon": -91.8208483,
+  "osm": "way/1474191511"
+ },
+ {
+  "consulta": "Mercado Alonso Felipe de Andrade",
+  "nombre": "Mercado Alonso Felipe de Andrade",
+  "tipo": "amenity/marketplace",
+  "lat": 18.6400702,
+  "lon": -91.8385731,
+  "osm": "node/2332266585"
+ },
+ {
+  "consulta": "Laguna Azul",
+  "nombre": "Laguna Azul",
+  "tipo": "highway/residential",
+  "lat": 18.6639465,
+  "lon": -91.7796089,
+  "osm": "way/954441200"
+ },
+ {
+  "consulta": "San Agustín del Palmar",
+  "nombre": "COL. SAN AGUSTIN DEL PALMAR",
+  "tipo": "place/hamlet",
+  "lat": 18.6566728,
+  "lon": -91.8182802,
+  "osm": "node/2333159795"
+ },
+ {
+  "consulta": "Solidaridad Urbana",
+  "nombre": "COL. SOLIDARIDAD URBANA",
+  "tipo": "place/hamlet",
+  "lat": 18.6445954,
+  "lon": -91.7790145,
+  "osm": "node/2333186612"
+ },
+ {
+  "consulta": "Bellavista",
+  "nombre": "Calle Bellavista",
+  "tipo": "highway/residential",
+  "lat": 18.6631678,
+  "lon": -91.7994645,
+  "osm": "way/114002468"
+ },
+ {
+  "consulta": "Delfines",
+  "nombre": "Mirador de Delfines",
+  "tipo": "tourism/viewpoint",
+  "lat": 18.6365721,
+  "lon": -91.836617,
+  "osm": "way/1474008782"
+ },
+ {
+  "consulta": "Concordia",
+  "nombre": "Avenida Concordia",
+  "tipo": "highway/tertiary",
+  "lat": 18.6496002,
+  "lon": -91.8143345,
+  "osm": "way/113835841"
+ },
+ {
+  "consulta": "Miguel de la Madrid",
+  "nombre": "COL. MIGUEL DE LA MADRID",
+  "tipo": "place/hamlet",
+  "lat": 18.6402452,
+  "lon": -91.8118,
+  "osm": "node/2333154281"
+ },
+ {
+  "consulta": "Santa Rosalía",
+  "nombre": "COL. SANTA ROSALIA",
+  "tipo": "place/hamlet",
+  "lat": 18.6576116,
+  "lon": -91.8102218,
+  "osm": "node/2332382662"
+ },
+ {
+  "consulta": "Plaza Zentralia",
+  "nombre": "Plaza Zentralia",
+  "tipo": "place/square",
+  "lat": 18.6538783,
+  "lon": -91.8075352,
+  "osm": "node/5104421001"
+ },
+ {
+  "consulta": "Puente El Zacatal",
+  "nombre": "Puente El Zacatal",
+  "tipo": "highway/motorway",
+  "lat": 18.6211405,
+  "lon": -91.8416421,
+  "osm": "way/26430046"
+ },
+ {
+  "consulta": "Parque Zaragoza",
+  "nombre": "Parque I. Zaragoza",
+  "tipo": "leisure/park",
+  "lat": 18.6382327,
+  "lon": -91.8357513,
+  "osm": "way/113835884"
+ },
+ {
+  "consulta": "COL. CENTRO",
+  "nombre": "COL. CENTRO",
+  "tipo": "place/hamlet",
+  "lat": 18.6399846,
+  "lon": -91.8363787,
+  "osm": "node/2332373261"
+ },
+ {
+  "consulta": "COL. CUAUHTEMOC",
+  "nombre": "Colonia Cuauhtemoc",
+  "tipo": "place/hamlet",
+  "lat": 18.6410215,
+  "lon": -91.8283535,
+  "osm": "node/2332373352"
+ },
+ {
+  "consulta": "COL. CAMARONEROS",
+  "nombre": "COL. CAMARONEROS",
+  "tipo": "place/hamlet",
+  "lat": 18.6511059,
+  "lon": -91.8164016,
+  "osm": "node/2332383501"
+ },
+ {
+  "consulta": "COL. FOVISSTE",
+  "nombre": "COL. FOVISSTE",
+  "tipo": "place/hamlet",
+  "lat": 18.6506143,
+  "lon": -91.8096542,
+  "osm": "node/2333158621"
+ },
+ {
+  "consulta": "COL. OBRERA",
+  "nombre": "COL. OBRERA",
+  "tipo": "place/hamlet",
+  "lat": 18.6618402,
+  "lon": -91.8156077,
+  "osm": "node/2332382264"
+ },
+ {
+  "consulta": "COL. EMILIANO ZAPATA",
+  "nombre": "COL. EMILIANO ZAPATA",
+  "tipo": "place/hamlet",
+  "lat": 18.6374801,
+  "lon": -91.815834,
+  "osm": "node/2333153776"
+ },
+ {
+  "consulta": "COL. 23 DE JULIO",
+  "nombre": "COL. 23 DE JULIO",
+  "tipo": "place/hamlet",
+  "lat": 18.6405291,
+  "lon": -91.7896553,
+  "osm": "node/2333183723"
+ },
+ {
+  "consulta": "COL. RENOVACION I",
+  "nombre": "COL. RENOVACION I",
+  "tipo": "place/hamlet",
+  "lat": 18.6439855,
+  "lon": -91.7830485,
+  "osm": "node/2333182235"
+ },
+ {
+  "consulta": "COL. RENOVACION II",
+  "nombre": "COL. RENOVACION II",
+  "tipo": "place/hamlet",
+  "lat": 18.6380486,
+  "lon": -91.7814177,
+  "osm": "node/2333182272"
+ },
+ {
+  "consulta": "COL. SAN NICOLAS",
+  "nombre": "COL. SAN NICOLAS",
+  "tipo": "place/hamlet",
+  "lat": 18.6619984,
+  "lon": -91.8013304,
+  "osm": "node/2333295775"
+ },
+ {
+  "consulta": "FRACC. SAN MANUEL",
+  "nombre": "FRACC. SAN MANUEL",
+  "tipo": "place/hamlet",
+  "lat": 18.6633605,
+  "lon": -91.7976183,
+  "osm": "node/2333296922"
+ }
+]

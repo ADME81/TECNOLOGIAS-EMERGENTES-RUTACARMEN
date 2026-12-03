@@ -1,0 +1,8 @@
+**/node_modules
+frontend/dist
+datos/osm_teselas
+**/__pycache__
+**/.pytest_cache
+*.db
+.env
+.git

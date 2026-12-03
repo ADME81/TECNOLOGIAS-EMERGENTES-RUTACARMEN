@@ -1,0 +1,112 @@
+[
+ {
+  "n": 46,
+  "lat": 18.649963195652177,
+  "lon": -91.84124004347825,
+  "calle": "Calle 51-A",
+  "punto": "Centro",
+  "punto_m": 935.4358359835749,
+  "dmed": 804.3746044316952,
+  "dmax": 1719.3696131842291,
+  "nodo": 25
+ },
+ {
+  "n": 17,
+  "lat": 18.66183117647059,
+  "lon": -91.82598717647059,
+  "calle": "Calle Ballena",
+  "punto": "San Agustín del Palmar",
+  "punto_m": 978.6598972662877,
+  "dmed": 645.8081405450148,
+  "dmax": 878.5526557854677,
+  "nodo": 311
+ },
+ {
+  "n": 12,
+  "lat": 18.640920416666663,
+  "lon": -91.77419199999999,
+  "calle": "Calle Santo Tomás",
+  "punto": "Renovación II",
+  "punto_m": 818.3712786246332,
+  "dmed": 634.9545386310293,
+  "dmax": 851.4402162105597,
+  "nodo": 724
+ },
+ {
+  "n": 10,
+  "lat": 18.6301916,
+  "lon": -91.82267850000001,
+  "calle": "Calle Pescador",
+  "punto": "Manigua",
+  "punto_m": 710.9850263768386,
+  "dmed": 673.7395498231338,
+  "dmax": 841.2704209432495,
+  "nodo": 108
+ },
+ {
+  "n": 8,
+  "lat": 18.635379375,
+  "lon": -91.807224125,
+  "calle": "Calle Arroyo de los Franceses",
+  "punto": "Miguel de la Madrid",
+  "punto_m": 889.4592998261918,
+  "dmed": 706.7581506191618,
+  "dmax": 856.6504514186676,
+  "nodo": 331
+ },
+ {
+  "n": 6,
+  "lat": 18.668005666666666,
+  "lon": -91.77779116666666,
+  "calle": "Avenida Palo de Tinte",
+  "punto": "Fracc. Residencial del Lago",
+  "punto_m": 586.6428149827885,
+  "dmed": 587.3454650791485,
+  "dmax": 665.8739665226591,
+  "nodo": 657
+ },
+ {
+  "n": 5,
+  "lat": 18.669356200000003,
+  "lon": -91.7666124,
+  "calle": "Privada Caracoles",
+  "punto": "Fracc. Residencial del Lago",
+  "punto_m": 1484.8895568611247,
+  "dmed": 765.5304300314925,
+  "dmax": 974.1591471846774,
+  "nodo": 742
+ },
+ {
+  "n": 3,
+  "lat": 18.658636333333334,
+  "lon": -91.79011133333331,
+  "calle": "Privada Arco Iris",
+  "punto": "Fracc. San Manuel",
+  "punto_m": 957.28702329749,
+  "dmed": 523.3276550152782,
+  "dmax": 567.4326689723517,
+  "nodo": 670
+ },
+ {
+  "n": 1,
+  "lat": 18.650337,
+  "lon": -91.765333,
+  "calle": "Avenida Edzná",
+  "punto": "Renovación I",
+  "punto_m": 1995.581878051272,
+  "dmed": 524.7095487658441,
+  "dmax": 524.7095487658441,
+  "nodo": 714
+ },
+ {
+  "n": 1,
+  "lat": 18.612106,
+  "lon": -91.857491,
+  "calle": "Carretera Villahermosa - Cd. del Carmen",
+  "punto": "Acceso poniente (Puente El Zacatal)",
+  "punto_m": 1948.6755248996278,
+  "dmed": 3480.0830443506725,
+  "dmax": 3480.0830443506725,
+  "nodo": 95
+ }
+]
