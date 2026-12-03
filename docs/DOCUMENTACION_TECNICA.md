@@ -192,9 +192,9 @@ El flujo real de preparación de datos en la versión 1.6 consta de los scripts 
 8. **`migrar_datos.py`** → migra las 8 tablas entre bases de datos (ej. SQLite → Supabase) y escribe `datos/bitacora_migracion.csv`.
 9. **`crear_notebook.py`** → genera `notebooks/prueba_de_concepto_physarum.ipynb`.
 
-> **Aclaración técnica respecto a los PDFs anexos de Semana 2 y Semana 3:**
-> - Los documentos anexos en `docs/` ([Arquitectura y Flujo de Toma de Decisiones](Arquitectura%20y%20Flujo%20de%20Toma%20de%20Decisiones%20-%20RutaCarmen.pdf) y [Documento Técnico - Prueba de Concepto](Documento%20T%C3%A9cnico%20-%20Prueba%20de%20Concepto%20RutaCarmen.pdf)) corresponden a entregables conceptuales de las Semanas 2 y 3, e incluyen fragmentos ilustrativos/pseudocódigo.
-> - En el código real de la v1.6: (a) `db.py` utiliza sesiones **síncronas** de SQLAlchemy (`Sesion`); (b) `construir_grafo.py` construye un grafo **no dirigido** en `grafo_carmen.json`; (c) `normalizar_iter.py` genera `iter_campeche_2020.csv` mientras que `pesos_inegi.py` genera `poblacion_esquinas.json` y `pesos_inegi.json`; y (d) el radio de accesibilidad peatonal configurado en `indicadores.py`, `recomendador.py` y `analizar_cobertura.py` es de **`500 m`** (en lugar de `400 m`).
+> **Aclaración técnica respecto a los PDFs anexos de Semana 2, Semana 3 y Manual de Usuario:**
+> - Los documentos anexos en `docs/` ([Arquitectura y Flujo de Toma de Decisiones](Arquitectura%20y%20Flujo%20de%20Toma%20de%20Decisiones%20-%20RutaCarmen.pdf), [Documento Técnico - Prueba de Concepto](Documento%20T%C3%A9cnico%20-%20Prueba%20de%20Concepto%20RutaCarmen.pdf) y [Manual de Usuario en PDF](Manual%20de%20Usuario%20-%20RutaCarmen%20v1.6.pdf)) incluyen diagramas conceptuales, ejemplos ilustrativos y una vista operativa general.
+> - En la implementación real de la versión 1.6: (a) `db.py` utiliza sesiones **síncronas** de SQLAlchemy (`Sesion`); (b) `construir_grafo.py` construye un grafo **no dirigido** en `grafo_carmen.json`; (c) `normalizar_iter.py` genera `iter_campeche_2020.csv` mientras que `pesos_inegi.py` genera `poblacion_esquinas.json` y `pesos_inegi.json`; (d) el radio de accesibilidad peatonal configurado en `indicadores.py`, `recomendador.py`, `analizar_cobertura.py` y `App.jsx` es de **`500 m`** (en lugar de `400 m`); y (e) las columnas reales del CSV de rutas en `datos/ejemplo_formato_rutas.csv` y `docs/manual_de_usuario.md` son `ruta,orden,lat,lon`.
 
 ---
 
