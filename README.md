@@ -212,9 +212,13 @@ Para el detalle completo de cada archivo, arquitectura, API y responsabilidades,
 
 ## Documentación del proyecto
 
-- [docs/DOCUMENTACION_TECNICA.md](docs/DOCUMENTACION_TECNICA.md) — Explicación completa del proyecto, arquitectura por subsistemas, módulos, endpoints, datos, pruebas y responsabilidades por integrante.
+- [docs/DOCUMENTACION_TECNICA.md](docs/DOCUMENTACION_TECNICA.md) — Explicación completa del proyecto, arquitectura por capas y subsistemas, diagrama de flujo y compuertas de decisión, modelo relacional, tubería ETL, estructura de archivos y responsabilidades por integrante.
+- [docs/API_REFERENCIA.md](docs/API_REFERENCIA.md) — Referencia completa de los 29 endpoints REST, esquemas Pydantic, matriz de permisos por perfil y variables de entorno.
 - [docs/manual_de_usuario.md](docs/manual_de_usuario.md) — Manual de uso organizado por perfil (ciudadano/visitante, planeador municipal y administrador).
 - [docs/Manual_Tecnico_RutaCarmen_v1.6.docx](docs/Manual_Tecnico_RutaCarmen_v1.6.docx) — Manual técnico formal de la versión 1.6.
+- [docs/Arquitectura y Flujo de Toma de Decisiones - RutaCarmen.pdf](docs/Arquitectura%20y%20Flujo%20de%20Toma%20de%20Decisiones%20-%20RutaCarmen.pdf) — Entregable de Semana 2: arquitectura por capas, pipeline ETL y reglas de decisión.
+- [docs/Documento Técnico - Prueba de Concepto RutaCarmen.pdf](docs/Documento%20T%C3%A9cnico%20-%20Prueba%20de%20Concepto%20RutaCarmen.pdf) — Entregable de Semana 3: informe técnico de Prueba de Concepto (PoC).
+- [docs/Plan_Proyecto_RutaCarmen_Completo_Ampliado (1).pdf](docs/Plan_Proyecto_RutaCarmen_Completo_Ampliado%20(1).pdf) — Plan del proyecto completo.
 
 ## Referencias
 
