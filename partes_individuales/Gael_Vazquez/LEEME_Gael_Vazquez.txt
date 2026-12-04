@@ -1,0 +1,29 @@
+RutaCarmen · Aportación individual
+Gael Alberto Vázquez Velázquez · Ingeniero Tecnológico de Despliegue
+Total: 87.2 horas-persona (20 % del proyecto)
+
+TAREAS
+- E03 Arquitectura y modelo E-R (9.0 h) — docs/Arquitectura y Flujo...pdf
+- API REST FastAPI, 33 rutas (22.9 h) — backend/app/main.py, servicios.py
+- Base de datos y seguridad JWT/PBKDF2 (11.0 h) — db.py, seguridad.py, supabase/
+- E10 Paquete de distribución (7.0 h) — Dockerfile, docker-compose.yml, lanzadores
+- E11 Reporte de instalación y compatibilidad (6.0 h) — falta en el repositorio
+- Despliegue en la nube, configuración y variables de entorno (7.0 h) — config.py, .env.ejemplo
+- Gestión y eventos Scrum (24.3 h)
+
+ARCHIVOS INCLUIDOS (15)
+- .dockerignore
+- .env.ejemplo
+- Dockerfile
+- INICIAR_RUTACARMEN.bat
+- INICIAR_RUTACARMEN.command
+- backend/app/__init__.py
+- backend/app/config.py
+- backend/app/db.py
+- backend/app/main.py
+- backend/app/seguridad.py
+- backend/app/servicios.py
+- backend/requirements.txt
+- docker-compose.yml
+- docs/Arquitectura y Flujo de Toma de Decisiones - RutaCarmen.pdf
+- supabase/migracion.sql

@@ -1,0 +1,32 @@
+RutaCarmen · Aportación individual
+Alison Verónica Cabral Rodríguez · Analista de Operación y Conversión
+Total: 87.2 horas-persona (20 % del proyecto)
+
+TAREAS
+- Motor Physarum: Kirchhoff, LU, adaptación y poda (17.0 h) — backend/app/motor/physarum.py
+- Grafo e indicadores (9.0 h) — red.py, indicadores.py
+- Simulación de fallas por inundación (8.0 h) — fallas.py
+- Construcción del grafo vial a partir de OpenStreetMap (4.0 h) — construir_grafo.py, grafo_carmen.json
+- Datos del Censo INEGI 2020: población por AGEB y por esquina (7.0 h) — normalizar_iter.py, pesos_inegi.py, iter_campeche_2020.csv
+- Recomendador IA k-means y análisis de cobertura (9.0 h) — recomendador.py, analizar_cobertura.py
+- E13 Bitácora de migración (6.9 h) — migrar_datos.py
+- E14 Acta de validación / pruebas de aceptación (2.0 h) — falta en el repositorio
+- Gestión y eventos Scrum (24.3 h)
+
+ARCHIVOS INCLUIDOS (16)
+- backend/app/motor/__init__.py
+- backend/app/motor/fallas.py
+- backend/app/motor/indicadores.py
+- backend/app/motor/physarum.py
+- backend/app/motor/recomendador.py
+- backend/app/motor/red.py
+- datos/grafo_carmen.json
+- datos/huecos_cobertura.json
+- datos/iter_campeche_2020.csv
+- datos/pesos_inegi.json
+- datos/poblacion_esquinas.json
+- scripts/analizar_cobertura.py
+- scripts/construir_grafo.py
+- scripts/migrar_datos.py
+- scripts/normalizar_iter.py
+- scripts/pesos_inegi.py

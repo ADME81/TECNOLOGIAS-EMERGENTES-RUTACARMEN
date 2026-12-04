@@ -202,13 +202,13 @@ GitHub Actions ejecuta las pruebas y la compilación de la interfaz en cada push
 
 | Integrante | Rol en el proyecto | Módulos y entregables principales |
 | --- | --- | --- |
-| **Alan Daniel Matuzz Enriquez** | Líder de implantación y gestión | Product Owner, coordinación general, plan del proyecto, cronograma, gestión de riesgos y defensa/pitch. |
-| **Gael Alberto Vazquez Velazquez** | Ingeniero tecnológico de despliegue | API REST (`backend/app/main.py`, `servicios.py`), persistencia y seguridad (`db.py`, `seguridad.py`, `supabase/`), empaquetado Docker y despliegue. |
-| **Carlos Rafael Mendez González** | Especialista funcional y configuración | Interfaz web React (`frontend/src/App.jsx`, `api.js`, `estilos.css`), mapa interactivo (`Mapa.jsx`), animación de iteraciones y flujo por perfiles. |
-| **Alison Veronica Cabral Rodríguez** | Analista de operación y conversión | Motor bioinspirado (`backend/app/motor/`), extracción y normalización OSM/INEGI (`scripts/`), simulación de fallas y migración de datos. |
-| **Gabriel Ernesto González Palomo** | Scrum Master y calidad | Pruebas automatizadas (`backend/tests/`), CI con GitHub Actions, documentación (`README.md`, `docs/`), manual de usuario y capacitación. |
+| **Alan Daniel Matuz Enríquez** | Líder de implantación y gestión | Plan v1.3, administración del repositorio (`README.md`, `DOCUMENTACION_TECNICA.md`, `.gitignore`), PoC (`notebooks/`, `crear_notebook.py`), teselas OSM (`descargar_osm.py`), puntos de demanda (`puntos_demanda.csv`, `geocodificacion_nominatim.json`), formato CSV y `escenarios_semilla.json`. |
+| **Gael Alberto Vázquez Velázquez** | Ingeniero tecnológico de despliegue | Arquitectura y modelo E-R, API REST (`backend/app/main.py`, `servicios.py`), BD y seguridad (`db.py`, `seguridad.py`, `supabase/`), configuración (`config.py`, `.env.ejemplo`), Docker y lanzadores locales. |
+| **Carlos Rafael Méndez González** | Especialista funcional y configuración | Interfaz web React (`frontend/src/App.jsx`, `api.js`, `estilos.css`, `frontend/dist/`), mapa interactivo Leaflet (`Mapa.jsx`), pestaña IA y asistente explicativo (`backend/app/asistente.py`). |
+| **Alison Verónica Cabral Rodríguez** | Analista de operación y conversión | Motor *Physarum* (`backend/app/motor/`), construcción del grafo vial (`construir_grafo.py`, `grafo_carmen.json`), normalización y pesos INEGI (`normalizar_iter.py`, `pesos_inegi.py`), análisis de cobertura y migración (`migrar_datos.py`). |
+| **Gabriel Ernesto González Palomo** | Diseñador de capacitación (Scrum Master y calidad) | 38 pruebas automatizadas (`backend/tests/`), CI GitHub Actions (`.github/workflows/pruebas.yml`), validación del recomendador (`validar_recomendador.py`), reporte PDF (`backend/app/reporte.py`), referencia API y manuales con capturas. |
 
-Para el detalle completo de cada archivo, arquitectura, API y responsabilidades, consulta [docs/DOCUMENTACION_TECNICA.md](docs/DOCUMENTACION_TECNICA.md).
+Para el detalle completo de cada archivo, arquitectura, API y responsabilidades, consulta [docs/DOCUMENTACION_TECNICA.md](docs/DOCUMENTACION_TECNICA.md). Cada entrega desglosada por integrante también está disponible en [partes_individuales/README.md](partes_individuales/README.md).
 
 ## Documentación del proyecto
 

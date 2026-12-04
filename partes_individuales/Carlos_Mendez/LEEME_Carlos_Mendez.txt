@@ -1,0 +1,31 @@
+RutaCarmen · Aportación individual
+Carlos Rafael Méndez González · Especialista Funcional y Configuración
+Total: 87.2 horas-persona (20 % del proyecto)
+
+TAREAS
+- E04 Mockup interactivo en Figma (7.0 h) — falta el enlace
+- Interfaz React por perfiles (15.0 h) — frontend/src/App.jsx, api.js, estilos.css
+- Mapa Leaflet y animación de iteraciones (8.0 h) — frontend/src/Mapa.jsx
+- Pestaña IA: sugerencias en mapa y chat (8.0 h) — App.jsx, Mapa.jsx
+- Asistente de IA completo: conexión NVIDIA/Gemini y respaldo local (7.0 h) — backend/app/asistente.py
+- E12 Matriz de usuarios y perfiles (5.0 h) — falta el documento
+- Pantallas de comparación y fallas (7.0 h) — App.jsx
+- Compilación y pruebas de extremo a extremo en el MVP E06 (5.9 h) — frontend/dist, vite.config.js
+- Gestión y eventos Scrum (24.3 h)
+
+ARCHIVOS INCLUIDOS (15)
+- backend/app/asistente.py
+- frontend/dist/assets/index-CwUEkFWf.js
+- frontend/dist/assets/index-LObIda2n.css
+- frontend/dist/favicon.svg
+- frontend/dist/index.html
+- frontend/index.html
+- frontend/package-lock.json
+- frontend/package.json
+- frontend/public/favicon.svg
+- frontend/src/App.jsx
+- frontend/src/Mapa.jsx
+- frontend/src/api.js
+- frontend/src/estilos.css
+- frontend/src/main.jsx
+- frontend/vite.config.js

@@ -1,0 +1,49 @@
+RutaCarmen · Aportación individual
+Alan Daniel Matuz Enríquez · Líder de Implantación y Gestión (Product Owner)
+Total: 87.2 horas-persona (20 % del proyecto)
+
+TAREAS
+- E01 Ficha técnica del sistema (4.0 h) — falta en el repositorio
+- Plan del proyecto v1.3 ampliado: alcance, cronograma, PERT, riesgos (11.0 h) — incluido
+- E09 Plan de implantación, horas-persona y RACI (6.0 h) — capítulos 9 y 10 del plan
+- Administración del repositorio y README general (7.0 h) — README.md, .gitignore, historial de Git
+- Documentación técnica del sistema (6.0 h) — docs/DOCUMENTACION_TECNICA.md
+- Estado del arte e innovación para la defensa (4.0 h)
+- E05 Prueba de concepto: notebook e informe técnico (8.0 h) — notebooks/, crear_notebook.py, informe PDF
+- Selección y geocodificación de los 24 puntos de demanda con Nominatim (3.0 h) — puntos_demanda.csv, geocodificacion_nominatim.json
+- Descarga del mapa de OpenStreetMap en 15 teselas (2.0 h) — descargar_osm.py, datos/osm_teselas/
+- Formato para recibir las rutas actuales del municipio (1.0 h) — ejemplo_formato_rutas.csv
+- Escenarios precalculados para la demostración (3.0 h) — precalcular_escenarios.py, escenarios_semilla.json
+- E08 Pitch de venta y demostración (5.0 h) — presentaciones en línea
+- E16 Acta de cierre (2.9 h) — falta en el repositorio
+- Gestión y eventos Scrum (24.3 h)
+
+ARCHIVOS INCLUIDOS (28)
+- .gitignore
+- README.md
+- datos/ejemplo_formato_rutas.csv
+- datos/escenarios_semilla.json
+- datos/geocodificacion_nominatim.json
+- datos/osm_teselas/t00.osm
+- datos/osm_teselas/t01.osm
+- datos/osm_teselas/t02.osm
+- datos/osm_teselas/t03.osm
+- datos/osm_teselas/t04.osm
+- datos/osm_teselas/t05.osm
+- datos/osm_teselas/t06.osm
+- datos/osm_teselas/t07.osm
+- datos/osm_teselas/t08.osm
+- datos/osm_teselas/t09.osm
+- datos/osm_teselas/t10.osm
+- datos/osm_teselas/t11.osm
+- datos/osm_teselas/t12.osm
+- datos/osm_teselas/t13.osm
+- datos/osm_teselas/t14.osm
+- datos/puntos_demanda.csv
+- docs/DOCUMENTACION_TECNICA.md
+- docs/Documento Técnico - Prueba de Concepto RutaCarmen.pdf
+- docs/Plan_Proyecto_RutaCarmen_Completo_Ampliado (1).pdf
+- notebooks/prueba_de_concepto_physarum.ipynb
+- scripts/crear_notebook.py
+- scripts/descargar_osm.py
+- scripts/precalcular_escenarios.py

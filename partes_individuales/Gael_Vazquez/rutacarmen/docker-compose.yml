@@ -1,0 +1,21 @@
+# Instalación con un solo comando:  docker compose up -d   ->  http://localhost:8000
+services:
+  rutacarmen:
+    build: .
+    image: rutacarmen:1.0
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      JWT_SECRETO: ${JWT_SECRETO:-cambia-este-secreto-por-uno-largo-y-aleatorio}
+      NVIDIA_API_KEY: ${NVIDIA_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    volumes:
+      - datos_rutacarmen:/app/var
+    restart: unless-stopped
+
+volumes:
+  datos_rutacarmen:

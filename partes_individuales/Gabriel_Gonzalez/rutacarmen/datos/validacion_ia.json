@@ -1,0 +1,25 @@
+{
+ "base": {
+  "longitud_km": 17.52,
+  "cobertura_pct": 85.1,
+  "tolerancia_fallas": 0.875,
+  "distancia_media_km": 1.991,
+  "cob_pob": 89.0
+ },
+ "manual": {
+  "longitud_km": 24.49,
+  "cobertura_pct": 95.9,
+  "tolerancia_fallas": 0.888,
+  "distancia_media_km": 2.1,
+  "cob_pob": 96.6,
+  "it": 118
+ },
+ "ia": {
+  "longitud_km": 20.17,
+  "cobertura_pct": 92.1,
+  "tolerancia_fallas": 0.869,
+  "distancia_media_km": 2.062,
+  "cob_pob": 95.0,
+  "it": 134
+ }
+}

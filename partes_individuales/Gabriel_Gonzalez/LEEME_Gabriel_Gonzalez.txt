@@ -1,0 +1,36 @@
+RutaCarmen · Aportación individual
+Gabriel Ernesto González Palomo · Diseñador de Capacitación (Scrum Master y calidad)
+Total: 87.2 horas-persona (20 % del proyecto)
+
+TAREAS
+- E02 Historias de usuario y backlog (6.0 h) — GitHub Projects
+- 38 pruebas automatizadas (14.0 h) — backend/tests/, pytest.ini, requirements-dev.txt
+- Integración continua GitHub Actions (4.0 h) — .github/workflows/pruebas.yml
+- Validación del recomendador de IA (4.0 h) — validar_recomendador.py, validacion_ia.json
+- E07 Reporte de calidad del repositorio (4.0 h) — falta el PDF
+- E15 Kit de capacitación: manuales (10.1 h) — manual_de_usuario.md, Manual de Usuario v1.6.pdf, Manual Técnico .docx
+- Capturas de pantalla para los manuales (4.0 h) — docs/img/
+- Videotutorial y sesión en vivo (6.0 h) — falta el enlace del video
+- Reporte PDF de escenarios (3.0 h) — backend/app/reporte.py
+- Referencia de la API para usuarios técnicos (2.9 h) — docs/API_REFERENCIA.md
+- Facilitación Scrum (4.9 h)
+- Gestión y eventos Scrum (24.3 h)
+
+ARCHIVOS INCLUIDOS (17)
+- .github/workflows/pruebas.yml
+- backend/app/reporte.py
+- backend/pytest.ini
+- backend/requirements-dev.txt
+- backend/tests/test_api.py
+- backend/tests/test_ia.py
+- backend/tests/test_motor.py
+- datos/validacion_ia.json
+- docs/API_REFERENCIA.md
+- docs/Manual de Usuario - RutaCarmen v1.6.pdf
+- docs/Manual_Tecnico_RutaCarmen_v1.6.docx
+- docs/img/comparar.png
+- docs/img/explorar.png
+- docs/img/falla.png
+- docs/img/movil.png
+- docs/manual_de_usuario.md
+- scripts/validar_recomendador.py
